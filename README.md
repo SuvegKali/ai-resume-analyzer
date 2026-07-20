@@ -4,7 +4,7 @@ An intelligent resume evaluation platform that mimics real Applicant Tracking
 System (ATS) behavior. Upload a resume, paste a job description, and get an
 ATS match score, keyword gap analysis, and recruiter-style feedback.
 
-Built to spec from `AI_Resume_Analyzer_SRS.pdf`.
+Built to spec from a formal IEEE-830 style Software Requirements Specification.
 
 ## How it works
 
